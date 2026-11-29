@@ -31,7 +31,7 @@ theorem with every definition unfolded (`Erdos1194Final.erdos_1194_upper_log_ele
 This repository is a port of a development that was written and audited with Lean 4.33.1 and Mathlib
 commit `0df444a360eaa60ab8c11dca51a86af692955474`. The first git commit is that development, unchanged.
 The port changed the toolchain, added Lean's module system to every file, and replaced the import of
-formal-conjectures by the file `Erdos1194/FCDefs.lean`. `PORT_REPORT.md` lists every change.
+formal-conjectures by the file `Erdos1194/FCDefs.lean`. The git history shows every change.
 
 The proof was found and formalized by AI agents. The written proof is not peer reviewed.
 
