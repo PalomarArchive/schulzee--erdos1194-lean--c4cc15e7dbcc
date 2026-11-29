@@ -1,6 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-# formalization.yaml v0.4. The values that start with TEMPLATE are decisions of the repository
-# owner; `ruby scripts/validate-formalization.rb` fails until they are replaced.
+# formalization.yaml v0.4.
 version: "v0.4"
 
 project:
@@ -13,10 +12,10 @@ project:
     Problem 1194. The proof builds the set in stages; each stage uses a conflict-free transversal
     of a star system, obtained by a semi-random (nibble) argument.
   authors:
-    - "TEMPLATE: owner decision, human author name string (public)"
+    - "Thomas Schulze"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "TEMPLATE: owner decision, human maintainer name string (public)"
+    - "Thomas Schulze"
 
 classification:
   arxiv: [math.CO, math.NT]
@@ -60,7 +59,7 @@ status:
 automation:
   methods:
     - method: autonomous
-      tool_setup: "TEMPLATE: owner decision, exact models and agent framework"
+      tool_setup: "Claude Fable 5.2 (Anthropic) agents run with Claude Code: one coordinating agent and about 30 work-package agents. The written proof was refereed once by a GPT-6.2 Astra (OpenAI) agent."
   notes: "AI agents found the proof, wrote the paper and wrote the Lean development. A human owner directed the work and did not write mathematics."
 
 review:
