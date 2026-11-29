@@ -1,4 +1,8 @@
-import Erdos1194.Defs
+module
+
+public import Erdos1194.Defs
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the covering step (common module; no `sorry`)

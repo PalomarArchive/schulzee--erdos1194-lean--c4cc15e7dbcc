@@ -1,5 +1,9 @@
-import Erdos1194.Bernstein
-import Erdos1194.LemmaT
+module
+
+public import Erdos1194.Bernstein
+public import Erdos1194.LemmaT
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: pairs of causes in an abstract setting (tools for STT_PROOF §6.7)

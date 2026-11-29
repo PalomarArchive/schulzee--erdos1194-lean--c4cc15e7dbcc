@@ -1,6 +1,10 @@
-import Erdos1194.T5.Basics
-import Erdos1194.Lemma5Case13
-import Erdos1194.Asymptotics
+module
+
+public import Erdos1194.T5.Basics
+public import Erdos1194.Lemma5Case13
+public import Erdos1194.Asymptotics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — the cases with one candidate (no `sorry`)

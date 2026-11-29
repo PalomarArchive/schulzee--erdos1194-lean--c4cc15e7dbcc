@@ -1,5 +1,9 @@
-import Mathlib
-import FormalConjectures.ErdosProblems.«1194»
+module
+
+public import Mathlib
+public import Erdos1194.FCDefs
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side `a_n ≤ C n^3 / log n`: definitions

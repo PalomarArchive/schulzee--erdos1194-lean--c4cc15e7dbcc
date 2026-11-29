@@ -3,13 +3,20 @@ Copyright (c) 2026 Boris Alexeev. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Boris Alexeev, Codex
 -/
-import Mathlib.Data.NNReal.Defs
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Push
+-- Modified copy (2026-11-29) of the file of https://github.com/plby/lean-proofs at commit
+-- 8822f7ddef30fadbd92e1c6ab4ed897af356af5e.  Changes: `module` header, `public import`,
+-- `@[expose] public section` (Lean module system).  No other change.  See vendor/README.md.
+module
+
+public import Mathlib.Data.NNReal.Defs
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Push
+
+@[expose] public section
 
 /-!
 # Finite probability tools for Erdős Problem 207

@@ -1,8 +1,12 @@
-import Erdos1194.ProbBasics
-import Erdos1194.Cover
-import Erdos1194.LemmaT
-import Erdos1194.Asymptotics
-import Erdos1194.ConflictSystem
+module
+
+public import Erdos1194.ProbBasics
+public import Erdos1194.Cover
+public import Erdos1194.LemmaT
+public import Erdos1194.Asymptotics
+public import Erdos1194.ConflictSystem
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 4 (f), (g) (package B2)

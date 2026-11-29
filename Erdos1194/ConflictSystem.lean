@@ -1,8 +1,12 @@
-import Erdos1194.CommonPartners
-import Erdos1194.H0Pairs
-import Erdos1194.H0Relation
-import Erdos1194.H0Triples
-import Erdos1194.H0Quads
+module
+
+public import Erdos1194.CommonPartners
+public import Erdos1194.H0Pairs
+public import Erdos1194.H0Relation
+public import Erdos1194.H0Triples
+public import Erdos1194.H0Quads
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: milestone M2, the conflict system (complete; no `sorry`)

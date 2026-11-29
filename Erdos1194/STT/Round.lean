@@ -1,4 +1,8 @@
-import Erdos1194.STT.Assembly
+module
+
+public import Erdos1194.STT.Assembly
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the Round Lemma from the statements of the round (STT_PROOF §6.9, §7)

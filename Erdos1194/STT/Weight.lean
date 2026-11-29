@@ -1,4 +1,8 @@
-import Erdos1194.STT.Statements
+module
+
+public import Erdos1194.STT.Statements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the weight recursion (STT_PROOF §7, Lemma R6)

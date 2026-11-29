@@ -1,5 +1,9 @@
-import Mathlib
-import ErdosProblems.Erdos207.FiniteRealExpectation
+module
+
+public import Mathlib
+public import ErdosProblems.Erdos207.FiniteRealExpectation
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: tail bounds in the finite product space (early test T-d; no `sorry`)
@@ -88,7 +92,7 @@ theorem mgf_wsum_le (p : I → ℝ≥0) (hp : ∀ i, p i ≤ 1) (a : I → ℝ) 
       linarith
     · rw [e3] at h4 ⊢
       linarith
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro i _
     simpa using (hterm i).1
   · intro i _

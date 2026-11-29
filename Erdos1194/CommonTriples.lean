@@ -1,4 +1,8 @@
-import Erdos1194.ConflictSystem
+module
+
+public import Erdos1194.ConflictSystem
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module C5, second item: Lemma C (complete proof, no `sorry`)

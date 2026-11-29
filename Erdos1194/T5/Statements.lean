@@ -1,4 +1,8 @@
-import Erdos1194.ToolStatements
+module
+
+public import Erdos1194.ToolStatements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — definitions and case statements

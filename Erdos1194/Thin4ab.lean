@@ -1,4 +1,8 @@
-import Erdos1194.ProbBasics
+module
+
+public import Erdos1194.ProbBasics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 4 (a), (b) (package A7)

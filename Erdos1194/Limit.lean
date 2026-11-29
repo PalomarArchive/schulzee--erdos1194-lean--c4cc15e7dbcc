@@ -1,4 +1,8 @@
-import Erdos1194.Statements
+module
+
+public import Erdos1194.Statements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module L4b, the limit (complete proof, no `sorry`)

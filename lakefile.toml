@@ -1,0 +1,30 @@
+name = "erdos1194"
+version = "0.1.0"
+defaultTargets = ["ErdosProblems", "Erdos1194", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+# Two third-party files (module names ErdosProblems.Erdos207.*); see vendor/README.md.
+[[lean_lib]]
+name = "ErdosProblems"
+srcDir = "vendor"
+globs = ["ErdosProblems.+"]
+
+[[lean_lib]]
+name = "Erdos1194"
+globs = ["Erdos1194.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

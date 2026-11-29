@@ -1,4 +1,8 @@
-import Erdos1194.STT.Statements
+module
+
+public import Erdos1194.STT.Statements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the assembly of the Star Transversal Theorem (STT_PROOF §3.1, §3.4, §8)

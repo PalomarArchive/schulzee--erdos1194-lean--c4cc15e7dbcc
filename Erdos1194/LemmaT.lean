@@ -1,4 +1,8 @@
-import Erdos1194.ToolStatements
+module
+
+public import Erdos1194.ToolStatements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma T (tool (P4) of STT_PROOF §2; Lemma T of PAPER_G §4)

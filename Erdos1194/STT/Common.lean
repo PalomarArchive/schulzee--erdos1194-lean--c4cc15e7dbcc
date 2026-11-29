@@ -1,4 +1,8 @@
-import Erdos1194.STT.Round
+module
+
+public import Erdos1194.STT.Round
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: common lemmas of the round (no `sorry`)

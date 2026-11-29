@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4. The values that start with TEMPLATE are decisions of the repository
+# owner; `ruby scripts/validate-formalization.rb` fails until they are replaced.
+version: "v0.4"
+
+project:
+  name: "A perfect difference set with a_n <= C n^3 / log n (upper side of Erdős Problem 1194)"
+  description: >-
+    A Lean 4 proof that there is a perfect difference set A of positive integers and a constant C
+    such that a_n <= C n^3 / log n for all n >= 2, where a_n is the larger element of the unique
+    pair of A with difference n. This improves the bound a_n << n^3 of the greedy construction by a
+    logarithm and answers Problem 1 of Cilleruelo and Nathanson (2008). It does not solve Erdős
+    Problem 1194. The proof builds the set in stages; each stage uses a conflict-free transversal
+    of a star system, obtained by a semi-random (nibble) argument.
+  authors:
+    - "TEMPLATE: owner decision, human author name string (public)"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "TEMPLATE: owner decision, human maintainer name string (public)"
+
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: ["11B13", "11B34", "05B10", "05D40"]
+
+sources:
+  - title: "A perfect difference set with a_n <= C n^3 / log n"
+    type: original-proof
+    relationship: other
+    location: "https://github.com/schulzee/erdos1194-upper-bound"
+    note: "AI-generated written proof. Not peer reviewed."
+  - title: "Finding an almost perfect matching in a hypergraph avoiding forbidden submatchings"
+    authors: ["Michelle Delcourt", "Luke Postle"]
+    type: paper
+    id: "doi:10.1112/jlms.70660"
+    relationship: background
+    note: "Source of the method. The transversal theorem is a special case of Theorem 1.16 up to one constant; it is proved directly here."
+  - title: "Perfect difference sets constructed from Sidon sets"
+    authors: ["Javier Cilleruelo", "Melvyn B. Nathanson"]
+    type: paper
+    id: "arXiv:math/0609244"
+    relationship: background
+    note: "Problem 1 asks for a perfect difference set with t_n = o(n^3)."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean"
+    relationship: other
+    note: "Source of the three definitions of the Challenge (verbatim copies)."
+  - id: "https://github.com/plby/lean-proofs"
+    relationship: builds-on
+    note: "Two files of the finite probability framework (Erdos207) are used, with module-system changes; Apache-2.0."
+
+status:
+  scope: >-
+    Existence of one perfect difference set with the bound, for n >= 2. The constant C is not
+    explicit. The paper's text is not formalized line by line.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: autonomous
+      tool_setup: "TEMPLATE: owner decision, exact models and agent framework"
+  notes: "AI agents found the proof, wrote the paper and wrote the Lean development. A human owner directed the work and did not write mathematics."
+
+review:
+  status: "agent-reviewed"
+  notes: "Written proof: AI referees only, one from a different model family. Lean development: build, text scan, axiom report, kernel replay. No human mathematical review."

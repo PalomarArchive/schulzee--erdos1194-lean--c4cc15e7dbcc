@@ -1,4 +1,8 @@
-import Erdos1194.T5.CaseTwoTools
+module
+
+public import Erdos1194.T5.CaseTwoTools
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — the cases with two candidates (no `sorry`)

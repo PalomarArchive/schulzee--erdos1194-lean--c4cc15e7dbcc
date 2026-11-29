@@ -1,6 +1,10 @@
-import Erdos1194.Asymptotics
-import Erdos1194.ProbBasics
-import Erdos1194.H0Structure
+module
+
+public import Erdos1194.Asymptotics
+public import Erdos1194.ProbBasics
+public import Erdos1194.H0Structure
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma APP (package C6; complete proof, no `sorry`)

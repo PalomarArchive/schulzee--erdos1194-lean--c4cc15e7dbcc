@@ -1,8 +1,12 @@
-import Erdos1194.Bernstein
-import Erdos1194.LemmaT
-import Erdos1194.STT.Round
-import Erdos1194.STT.Destroy
-import Erdos1194.STT.Common
+module
+
+public import Erdos1194.Bernstein
+public import Erdos1194.LemmaT
+public import Erdos1194.STT.Round
+public import Erdos1194.STT.Destroy
+public import Erdos1194.STT.Common
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: (B-ii), (B-iii) and Dist₁ of the round (STT_PROOF §6.5, §6.8)

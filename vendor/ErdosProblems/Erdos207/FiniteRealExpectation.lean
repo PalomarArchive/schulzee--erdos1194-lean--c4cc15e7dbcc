@@ -3,8 +3,15 @@ Copyright (c) 2026 Boris Alexeev. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Boris Alexeev, Codex
 -/
-import ErdosProblems.Erdos207.FiniteProbability
-import Mathlib.Analysis.Complex.Exponential
+-- Modified copy (2026-11-29) of the file of https://github.com/plby/lean-proofs at commit
+-- 8822f7ddef30fadbd92e1c6ab4ed897af356af5e.  Changes: `module` header, `public import`,
+-- `@[expose] public section` (Lean module system).  No other change.  See vendor/README.md.
+module
+
+public import ErdosProblems.Erdos207.FiniteProbability
+public import Mathlib.Analysis.Complex.Exponential
+
+@[expose] public section
 
 /-!
 # Real-valued expectations for finite laws

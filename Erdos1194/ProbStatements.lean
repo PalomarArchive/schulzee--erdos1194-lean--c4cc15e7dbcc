@@ -1,5 +1,9 @@
-import Erdos1194.Statements
-import ErdosProblems.Erdos207.FiniteRealExpectation
+module
+
+public import Erdos1194.Statements
+public import ErdosProblems.Erdos207.FiniteRealExpectation
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the probabilistic statements of milestone M3

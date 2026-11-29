@@ -1,5 +1,9 @@
-import Erdos1194.ProbStatements
-import Erdos1194.Tails
+module
+
+public import Erdos1194.ProbStatements
+public import Erdos1194.Tails
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: statements of the second wave (version 1 of 2026-11-29)

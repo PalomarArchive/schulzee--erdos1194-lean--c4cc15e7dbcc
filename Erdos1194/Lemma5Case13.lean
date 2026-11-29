@@ -1,5 +1,9 @@
-import Erdos1194.Defs
-import Erdos1194.Tails
+module
+
+public import Erdos1194.Defs
+public import Erdos1194.Tails
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5, case `i = 1`, `o = 3` (early test T-c; no `sorry`)

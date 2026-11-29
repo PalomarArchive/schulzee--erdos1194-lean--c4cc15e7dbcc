@@ -1,6 +1,10 @@
-import Erdos1194.T5.Statements
-import Erdos1194.ProbBasics
-import Erdos1194.Basics
+module
+
+public import Erdos1194.T5.Statements
+public import Erdos1194.ProbBasics
+public import Erdos1194.Basics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — general tools (no `sorry`)

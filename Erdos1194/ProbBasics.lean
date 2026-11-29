@@ -1,4 +1,8 @@
-import Erdos1194.ToolStatements
+module
+
+public import Erdos1194.ToolStatements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: common tools for the probabilistic modules (no `sorry`)

@@ -1,6 +1,10 @@
-import Erdos1194.Bernstein
-import Erdos1194.LemmaT
-import Erdos1194.STT.Round
+module
+
+public import Erdos1194.Bernstein
+public import Erdos1194.LemmaT
+public import Erdos1194.STT.Round
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the expectation of `Y` and `Dist₂` (STT_PROOF §6.4, §6.6)

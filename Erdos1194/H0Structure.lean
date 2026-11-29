@@ -1,4 +1,8 @@
-import Erdos1194.Transversal
+module
+
+public import Erdos1194.Transversal
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module C1, first part: Lemma 3(a) (complete proof, no `sorry`)

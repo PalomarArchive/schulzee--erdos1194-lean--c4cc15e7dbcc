@@ -1,4 +1,8 @@
-import Erdos1194.STT.Assembly
+module
+
+public import Erdos1194.STT.Assembly
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma R3, the deterministic inequality of (B-i) (STT_PROOF §6.2, §6.3)

@@ -1,6 +1,10 @@
-import Erdos1194.Thin4ab
-import Erdos1194.Asymptotics
-import Erdos1194.ConflictSystem
+module
+
+public import Erdos1194.Thin4ab
+public import Erdos1194.Asymptotics
+public import Erdos1194.ConflictSystem
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 4 (c), (d), (e) (package B1)

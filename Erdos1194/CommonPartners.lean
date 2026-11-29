@@ -1,4 +1,8 @@
-import Erdos1194.Transversal
+module
+
+public import Erdos1194.Transversal
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: modules L2 and C4 (complete proofs, no `sorry`)

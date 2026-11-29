@@ -1,5 +1,9 @@
-import Erdos1194.T5.CaseOne
-import Erdos1194.LemmaT
+module
+
+public import Erdos1194.T5.CaseOne
+public import Erdos1194.LemmaT
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — the case `i = 4`: counting (no `sorry`)

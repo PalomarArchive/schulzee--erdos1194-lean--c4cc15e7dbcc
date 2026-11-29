@@ -1,7 +1,11 @@
-import Erdos1194.Bernstein
-import Erdos1194.LemmaT
-import Erdos1194.STT.Round
-import Erdos1194.STT.Common
+module
+
+public import Erdos1194.Bernstein
+public import Erdos1194.LemmaT
+public import Erdos1194.STT.Round
+public import Erdos1194.STT.Common
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Claim A of the round (module R1, STT_PROOF §6.1)

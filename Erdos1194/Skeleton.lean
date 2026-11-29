@@ -1,31 +1,35 @@
-import Erdos1194.ProbBasics
-import Erdos1194.Bernstein
-import Erdos1194.LemmaT
-import Erdos1194.Asymptotics
-import Erdos1194.CountingFinish
-import Erdos1194.CommonTriples
-import Erdos1194.STT.Round
-import Erdos1194.Thin4ab
-import Erdos1194.Thin4cde
-import Erdos1194.Thin4fg
-import Erdos1194.Thin4hi
-import Erdos1194.Application
-import Erdos1194.T5.Assembly
-import Erdos1194.STT.Deterministic
-import Erdos1194.STT.Schedule
-import Erdos1194.STT.Destroy
-import Erdos1194.STT.ClaimA
-import Erdos1194.STT.Shrink
-import Erdos1194.STT.Weight
-import Erdos1194.STT.ExpectY
-import Erdos1194.STT.DegOver
-import Erdos1194.T5.CaseTwo
-import Erdos1194.T5.CaseThree
-import Erdos1194.T5.CaseFour
-import Erdos1194.Schedule
-import Erdos1194.StageStep
-import Erdos1194.Limit
-import Erdos1194.ConflictSystem
+module
+
+public import Erdos1194.ProbBasics
+public import Erdos1194.Bernstein
+public import Erdos1194.LemmaT
+public import Erdos1194.Asymptotics
+public import Erdos1194.CountingFinish
+public import Erdos1194.CommonTriples
+public import Erdos1194.STT.Round
+public import Erdos1194.Thin4ab
+public import Erdos1194.Thin4cde
+public import Erdos1194.Thin4fg
+public import Erdos1194.Thin4hi
+public import Erdos1194.Application
+public import Erdos1194.T5.Assembly
+public import Erdos1194.STT.Deterministic
+public import Erdos1194.STT.Schedule
+public import Erdos1194.STT.Destroy
+public import Erdos1194.STT.ClaimA
+public import Erdos1194.STT.Shrink
+public import Erdos1194.STT.Weight
+public import Erdos1194.STT.ExpectY
+public import Erdos1194.STT.DegOver
+public import Erdos1194.T5.CaseTwo
+public import Erdos1194.T5.CaseThree
+public import Erdos1194.T5.CaseFour
+public import Erdos1194.Schedule
+public import Erdos1194.StageStep
+public import Erdos1194.Limit
+public import Erdos1194.ConflictSystem
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: the end-to-end skeleton

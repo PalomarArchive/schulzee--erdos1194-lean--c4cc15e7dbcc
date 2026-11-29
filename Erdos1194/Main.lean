@@ -1,4 +1,8 @@
-import Erdos1194.Skeleton
+module
+
+public import Erdos1194.Skeleton
+
+@[expose] public section
 
 /-!
 # Erdős Problem 1194, upper side: the final theorem
@@ -6,41 +10,17 @@ import Erdos1194.Skeleton
 There is a perfect difference set `A` of positive integers with `a_n ≤ C · n^3 / log n` for all
 `n ≥ 2`, where `a_n` is the larger element of the unique pair of `A` with difference `n`.
 
-This file has: (1) the definitions of the statement, copied from the formal-conjectures file
-`FormalConjectures/ErdosProblems/1194.lean` (and the file that it uses), with a kernel check that
-the copies are the imported definitions; (2) the final theorem in these definitions; (3) the same
-theorem with every definition unfolded (no project definition and no formal-conjectures
+This file has: (1) the final theorem in the definitions of `Erdos1194/FCDefs.lean` (verbatim copies
+of the definitions of the formal-conjectures file `FormalConjectures/ErdosProblems/1194.lean` and
+of the file that it uses); (2) the same theorem with every definition unfolded (no project
 definition in the statement).
+
+`Solution.lean` states the theorem again with the name and the text of `Challenge.lean`.
 -/
 
 namespace Erdos1194Final
 
-/- ## 1. The definitions (verbatim copies, for the reader) -/
-
-/-- Copy of `IsPerfectDifferenceSet` (`FormalConjecturesForMathlib/Data/ZMod/PerfectDifferenceSet.lean`):
-the map `(a, b) ↦ a - b` from the pairs of distinct elements of `D` to the non-zero elements of
-`ZMod n` is a bijection.  For `n = 0`, `ZMod 0 = ℤ`. -/
-def IsPerfectDifferenceSet' (D : Set ℕ) (n : ℕ) : Prop :=
-  D.offDiag.BijOn (fun (a, b) => (a - b : ZMod n)) {x : ZMod n | x ≠ 0}
-
-/-- Copy of `Erdos1194.IsPerfectDifferenceSetInt`: a set of positive integers such that every
-non-zero integer is `a - b` for exactly one pair `(a, b)` of distinct elements. -/
-def IsPerfectDifferenceSetInt' (A : Set ℕ) : Prop :=
-  0 ∉ A ∧ IsPerfectDifferenceSet' A 0
-
-/-- Copy of `Erdos1194.IsLargerElement`: `a` is the larger element of a representation
-`n = a - b` with `a, b ∈ A`. -/
-def IsLargerElement' (A : Set ℕ) (n a : ℕ) : Prop :=
-  a ∈ A ∧ ∃ b ∈ A, a = b + n
-
-/-- The copies are the definitions of the formal-conjectures files (checked by the kernel). -/
-theorem defs_agree :
-    @IsPerfectDifferenceSet' = @IsPerfectDifferenceSet ∧
-    @IsPerfectDifferenceSetInt' = @Erdos1194.IsPerfectDifferenceSetInt ∧
-    @IsLargerElement' = @Erdos1194.IsLargerElement :=
-  ⟨rfl, rfl, rfl⟩
-
-/- ## 2. The final theorem, in the vocabulary of formal-conjectures
+/- ## 1. The final theorem, in the vocabulary of formal-conjectures
 
 The formal-conjectures file has the variant
 `erdos_1194.variants.greedy_upper_bound :
@@ -55,7 +35,7 @@ theorem erdos_1194_upper_log :
       ∀ a, Erdos1194.IsLargerElement A n a → (a : ℝ) ≤ C * (n : ℝ) ^ 3 / Real.log n :=
   Erdos1194Log.erdos_1194_upper_log
 
-/- ## 3. The same theorem with all definitions unfolded -/
+/- ## 2. The same theorem with all definitions unfolded -/
 
 /-- The final theorem in elementary terms: `A` is a set of natural numbers without `0`; every
 non-zero integer `m` is `a - b` for exactly one pair `(a, b)` of elements of `A`; and there is one

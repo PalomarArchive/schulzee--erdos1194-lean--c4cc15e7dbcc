@@ -1,4 +1,8 @@
-import Erdos1194.FarBlock
+module
+
+public import Erdos1194.FarBlock
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module L4a, one step of the construction (complete proof, no `sorry`)

@@ -1,6 +1,10 @@
-import Erdos1194.STT.Round
-import Erdos1194.STT.Destroy
-import Erdos1194.STT.DegOverTools
+module
+
+public import Erdos1194.STT.Round
+public import Erdos1194.STT.Destroy
+public import Erdos1194.STT.DegOverTools
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module R4d, the tails of `Deg` and `Over` (STT_PROOF §6.7)

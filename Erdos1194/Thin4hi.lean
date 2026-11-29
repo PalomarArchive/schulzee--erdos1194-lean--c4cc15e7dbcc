@@ -1,7 +1,11 @@
-import Erdos1194.Thin4ab
-import Erdos1194.Cover
-import Erdos1194.Asymptotics
-import Erdos1194.CommonTriples
+module
+
+public import Erdos1194.Thin4ab
+public import Erdos1194.Cover
+public import Erdos1194.Asymptotics
+public import Erdos1194.CommonTriples
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 4⁺ (h), (i) (package B3)

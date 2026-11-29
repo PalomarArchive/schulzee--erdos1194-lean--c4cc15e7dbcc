@@ -1,7 +1,11 @@
-import Erdos1194.T5.CaseOne
-import Erdos1194.Thin4ab
-import Erdos1194.Bernstein
-import Erdos1194.Asymptotics
+module
+
+public import Erdos1194.T5.CaseOne
+public import Erdos1194.Thin4ab
+public import Erdos1194.Bernstein
+public import Erdos1194.Asymptotics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — the summation over the cases (no `sorry`)

@@ -1,4 +1,8 @@
-import Erdos1194.STT.Assembly
+module
+
+public import Erdos1194.STT.Assembly
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma D3 and Lemma R0 (STT_PROOF §3.3, §5.3)

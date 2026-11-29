@@ -1,5 +1,9 @@
-import Erdos1194.T5.CaseFourCount
-import Erdos1194.Asymptotics
+module
+
+public import Erdos1194.T5.CaseFourCount
+public import Erdos1194.Asymptotics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma 5 (module T5) — the case `i = 4` (no `sorry`)

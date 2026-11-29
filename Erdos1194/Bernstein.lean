@@ -1,4 +1,8 @@
-import Erdos1194.ToolStatements
+module
+
+public import Erdos1194.ToolStatements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Bernstein tails (tools (P1), (P1′), (P2) of STT_PROOF §2)
@@ -130,7 +134,7 @@ theorem bern_mgf_le (p : I → ℝ≥0) (hp : ∀ i, p i ≤ 1) (a : I → ℝ) 
     · have : 0 ≤ (p i : ℝ) * Real.exp (c * a i) := mul_nonneg hp0 hexp.le
       linarith
     · linarith
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro i _
     simpa using (hterm i).1
   · intro i _

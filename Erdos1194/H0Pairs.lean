@@ -1,4 +1,8 @@
-import Erdos1194.H0Structure
+module
+
+public import Erdos1194.H0Structure
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: module C1, second part: Lemma 3(b) (complete proof, no `sorry`)

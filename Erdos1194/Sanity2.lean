@@ -1,5 +1,9 @@
-import Erdos1194.Schedule
-import Erdos1194.STT.Statements
+module
+
+public import Erdos1194.Schedule
+public import Erdos1194.STT.Statements
+
+@[expose] public section
 
 /-!
 # Non-vacuity tests (merge round 2)

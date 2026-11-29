@@ -1,5 +1,9 @@
-import Erdos1194.STT.Statements
-import Erdos1194.Asymptotics
+module
+
+public import Erdos1194.STT.Statements
+public import Erdos1194.Asymptotics
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: Lemma S and the numerical conditions (module M4, package B5)

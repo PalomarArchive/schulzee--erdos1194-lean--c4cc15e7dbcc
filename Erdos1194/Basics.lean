@@ -1,4 +1,8 @@
-import Erdos1194.Statements
+module
+
+public import Erdos1194.Statements
+
+@[expose] public section
 
 /-!
 # Erdős 1194, upper side: basic lemmas shared by the modules of the conflict system

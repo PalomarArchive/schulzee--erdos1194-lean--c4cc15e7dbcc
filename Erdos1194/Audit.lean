@@ -1,12 +1,15 @@
-import Erdos1194.Main
-import Erdos1194.Lemma5Case13
+module
+
+public import Erdos1194.Main
+public import Erdos1194.Lemma5Case13
+
+@[expose] public section
 
 /-!
 # Axiom audit
 
-The build log of this file (`build/logs/Erdos1194.Audit.log`) is the record.
-Expected: every line except the last one shows a subset of `propext`, `Classical.choice`,
-`Quot.sound`.  The last line shows `sorryAx` in addition, until all leaves are proved.
+The build output of this file is the record.  Expected: every line shows a subset of `propext`,
+`Classical.choice`, `Quot.sound`.
 -/
 
 open Erdos1194Log
@@ -81,7 +84,6 @@ open Erdos1194Log
 #print axioms T5.caseItem_31
 #print axioms T5.caseItem_30
 #print axioms T5.caseItem_40
-#print axioms Erdos1194Final.defs_agree
 #print axioms exists_both
 #print axioms lemma4_of_items
 #print axioms thinnedExists_of

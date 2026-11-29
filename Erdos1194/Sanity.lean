@@ -1,4 +1,8 @@
-import Erdos1194.Statements
+module
+
+public import Erdos1194.Statements
+
+@[expose] public section
 
 /-!
 # Sanity examples for `H₀` and the statements (kernel-checked)
